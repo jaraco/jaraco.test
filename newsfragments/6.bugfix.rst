@@ -1,0 +1,1 @@
+Prevent pytest from collecting ``jaraco.test`` as ``test`` and shadowing ``test.support`` when a wheel is installed. Running the test suite now requires pytest 8.4 or later.

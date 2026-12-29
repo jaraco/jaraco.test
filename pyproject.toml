@@ -36,7 +36,8 @@ Source = "https://github.com/jaraco/jaraco.test"
 [project.optional-dependencies]
 test = [
 	# upstream
-	"pytest >= 6, != 8.1.*",
+	# Apply pythonpath before loading entry-point plugins (pytest-dev/pytest#11118).
+	"pytest >= 8.4",
 
 	# local
 ]
